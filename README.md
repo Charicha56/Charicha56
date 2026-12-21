@@ -18,5 +18,5 @@ A dedicated **Cybersecurity and Digital Forensics Engineer** focused on AI secur
 
 
 
-📫 **Connect with me:** [LinkedIn]https://www.linkedin.com/in/charicha56/ | [Email]nyamhangcharich.5625@gmail.com
+📫 **Connect with me:** [LinkedIn]https://www.linkedin.com/in/charicha56/ | [Email]nyamhangcharich.5625@gmail.com |phone +255682394095
 
