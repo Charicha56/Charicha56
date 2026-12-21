@@ -2,7 +2,7 @@
 
 # Hi there, I'm CHARICHA CHARICHA 👋
 
-A dedicated **Cybersecurity and Digital Forensics Engineer** focused on building resilient systems, identifying vulnerabilities, and implementing robust security operations.
+A dedicated **Cybersecurity and Digital Forensics Engineer** focused on AI security, building resilient systems, identifying vulnerabilities, and implementing robust security operations.
 
 
 ### 🛡️ Core Focus Areas
